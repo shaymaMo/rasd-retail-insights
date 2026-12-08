@@ -9,7 +9,7 @@ export function buildAiContext(a: Analytics, warnings: string[], recs: RecCandid
   const r1 = (n: number | null) => (n === null ? null : Math.round(n * 10) / 10);
   return JSON.stringify({
     period: a.period,
-    monetary_unit: "وحدة الملف (غير محددة)",
+    monetary_unit: null,
     totals: {
       total_sales: a.totalSales,
       cost_of_goods_sold: a.cogs,

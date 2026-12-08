@@ -84,3 +84,12 @@ export function coverageLabel(d: number | null): string {
   if (d < 1) return "أقل من يوم";
   return days(Math.round(d));
 }
+
+const tf = new Intl.DateTimeFormat("ar-EG", { hour: "2-digit", minute: "2-digit" });
+
+export function timeLabel(d: Date): string {
+  return tf.format(d);
+}
+
+export const recsCount = (n: number) =>
+  plural(n, { one: "توصية واحدة مفسّرة", two: "توصيتان مفسّرتان", few: "توصيات مفسّرة", many: "توصية مفسّرة" });

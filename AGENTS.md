@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## RASD architecture
+- All figures come from `src/lib/rasd/*` (pure arithmetic, no AI); AI in `src/lib/ai.server.ts` only words pre-computed candidates and answers from the JSON context. Why: answers must stay tied to real uploaded data.
+- A figure the files cannot support is `null` and rendered as "غير متاح" with its reason, never 0. Why: zero would read as a real value.
+- Session state lives only in `RasdProvider` (`src/lib/rasd/store.tsx`), no persistence. Why: user chose current-session-only data.
+- Screens must work without AI: recommendations fall back to `fallbackText`. Why: AI failures must not hide computed evidence.

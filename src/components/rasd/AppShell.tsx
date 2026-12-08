@@ -21,7 +21,7 @@ export function AppShell({
 }: {
   title: string;
   subtitle: string;
-  crumb?: string;
+  crumb?: string | undefined;
   active: NavId;
   children: ReactNode;
 }) {

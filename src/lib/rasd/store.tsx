@@ -27,6 +27,8 @@ export interface ChatMessage {
   question: string;
   status: "pending" | "done" | "error";
   answer: AssistantAnswer | null;
+  /** Failure kind returned by the AI call: credits, busy or failed. */
+  error?: string;
 }
 
 export interface RecsState {
