@@ -31,7 +31,7 @@ export function AppShell({
       <aside className="bg-sidebar text-sidebar-foreground md:sticky md:top-0 md:h-screen md:w-56 md:shrink-0">
         <div className="flex items-baseline gap-3 px-5 pt-5 md:block md:px-5 md:pt-9">
           <p className="rasd-logo text-2xl font-bold">رَصْد</p>
-          <p className="text-sm tracking-wide md:mt-4">RASD</p>
+          <p className="text-sm tracking-wide md:mt-4">{"\n"}</p>
         </div>
         <nav aria-label="أقسام رَصْد" className="flex gap-1 overflow-x-auto px-3 py-3 md:mt-6 md:flex-col md:gap-2 md:px-5">
           {NAV.map((n) => (
