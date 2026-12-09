@@ -51,7 +51,7 @@ export function AppShell({
           ))}
         </nav>
         <p className="hidden px-5 text-sm leading-6 md:block">
-          {approved ? "فهم البيانات وتوحيدها قبل التحليل" : "تظهر النتائج بعد اعتماد البيانات."}
+          {approved ? "فهم البيانات وتوحيدها قبل التحليل" : "محذوف\n\n"}
         </p>
       </aside>
       <div className="min-w-0 flex-1">
