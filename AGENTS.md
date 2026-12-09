@@ -34,3 +34,7 @@ use the editor.
 - A figure the files cannot support is `null` and rendered as "غير متاح" with its reason, never 0. Why: zero would read as a real value.
 - Session state lives only in `RasdProvider` (`src/lib/rasd/store.tsx`), no persistence. Why: user chose current-session-only data.
 - Screens must work without AI: recommendations fall back to `fallbackText`. Why: AI failures must not hide computed evidence.
+
+## Fonts
+- Font files load via `@font-face` in `src/styles.css` from the jsDelivr mirror of `shaymaMo/rasad_fonts`; no Google Fonts link. Why: the user's repository is the official font source.
+- Thmanyah Sans is applied only through the `rasd-logo` utility (with `ss01`); everything else uses `--font-sans`. Why: the user restricted it to the logo wordmark.
