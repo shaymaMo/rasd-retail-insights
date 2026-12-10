@@ -19,6 +19,8 @@ export interface ParsedFile {
   size: number;
   fileType: "CSV" | "Excel";
   sheets: Sheet[];
+  /** The original file as chosen by the user, kept so it can be stored in the cloud. */
+  raw?: File | undefined;
 }
 
 export interface Source {

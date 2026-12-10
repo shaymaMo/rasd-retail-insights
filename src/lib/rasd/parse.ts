@@ -81,5 +81,6 @@ export async function parseFile(file: File): Promise<ParsedFile> {
     size: file.size,
     fileType: isCsv ? "CSV" : "Excel",
     sheets,
+    raw: file,
   };
 }
