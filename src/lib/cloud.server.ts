@@ -175,7 +175,7 @@ export async function saveState(input: { key: string; importId: string; state: S
       .from("data_imports")
       .update({
         mode: input.state.mode,
-        state: input.state as unknown as Json,
+        state: input.state as unknown as NonNullable<Json>,
         status: "draft",
         updated_at: new Date().toISOString(),
       })
