@@ -63,7 +63,7 @@ function QualityPage() {
       <StepBar current={3} reached={blocked ? 3 : 4} />
 
       {blocked ? (
-        <section className="rounded-2xl border border-warning bg-warning-soft p-5">
+        <section className="rounded-2xl border border-warning bg-card p-5">
           <h2 className="text-lg font-bold">
             التحليل متوقف • {errorsCount(q.errors.length)}
             {q.warnings.length ? ` • ${warningsCount(q.warnings.length)} ${q.warnings.length === 1 ? "يسمح" : "تسمح"} بتحليل جزئي` : ""}

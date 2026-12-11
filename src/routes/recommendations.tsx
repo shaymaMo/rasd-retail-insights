@@ -41,15 +41,14 @@ function Page() {
 }
 
 const BADGE: Record<Priority, string> = {
-  high: "bg-warning text-warning-foreground",
-  medium: "bg-accent text-accent-foreground",
-  low: "bg-secondary text-foreground",
+  high: "bg-priority-high-soft text-priority-high",
+  medium: "bg-warning-soft text-warning-foreground",
+  low: "bg-priority-low-soft text-priority-low",
 };
 
 function RecCard({ n, c, text, pending }: { n: number; c: RecCandidate; text: RecText; pending: boolean }) {
-  const high = c.priority === "high";
   return (
-    <section className={cn("rounded-2xl border bg-card p-5", high ? "border-e-[3px] border-warning" : "border-border")}>
+    <section className="rounded-2xl border border-border bg-card p-5">
       <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-3">
         <h2 className="text-lg font-bold leading-8">
           <span className="me-2">{num(n)}</span>
@@ -78,7 +77,7 @@ function RecCard({ n, c, text, pending }: { n: number; c: RecCandidate; text: Re
             </>
           )}
         </div>
-        <div className={cn("min-w-0 rounded-xl p-4 text-sm font-bold leading-7", high ? "bg-warning" : "border border-accent bg-secondary")}>
+        <div className="min-w-0 rounded-xl border border-border bg-secondary p-4 text-sm font-bold leading-7">
           <p>الدليل الرقمي</p>
           {c.evidence.map((line) => (
             <p key={line}>{line}</p>

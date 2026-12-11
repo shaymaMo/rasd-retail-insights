@@ -46,7 +46,7 @@ function Kpi({ label, value, note }: { label: string; value: string; note: strin
 /** A figure the files cannot support: shown as unavailable with the reason, never as zero. */
 function Unavailable({ label, word, reason }: { label: string; word: string; reason: string }) {
   return (
-    <section className="min-w-0 rounded-2xl border border-dashed border-sage-mid p-5">
+    <section className="min-w-0 rounded-2xl border border-border bg-secondary p-5">
       <p className="font-bold">{label}</p>
       <p className="mt-3 text-lg font-bold">{word}</p>
       <p className="mt-2 text-sm text-muted-foreground">{reason}</p>
@@ -113,7 +113,7 @@ function LeastMoving({ a }: { a: Analytics }) {
       ) : (
         <ul className="mt-4 space-y-3">
           {least.map((p) => (
-            <li key={p.key} className="rounded-xl bg-sage-soft p-4">
+            <li key={p.key} className="rounded-xl p-4">
               <p className="font-bold">{p.name}</p>
               <p className="mt-1 text-sm leading-7 text-muted-foreground">
                 {p.units > 0 ? `المباع: ${units(p.units)} خلال ${days(a.period.days)}` : `لا مبيعات مسجّلة خلال ${days(a.period.days)}`}
@@ -141,7 +141,7 @@ function Details({ a }: { a: Analytics }) {
       <div className="mt-4 overflow-x-auto">
         <table className="w-full min-w-[640px] text-sm">
           <thead>
-            <tr className="bg-sage-soft">
+            <tr className="bg-secondary">
               <Th>المنتج</Th>
               <Th>المبيعات</Th>
               <Th>الربح الإجمالي</Th>
@@ -213,7 +213,7 @@ function Dashboard({ approved }: { approved: Approved }) {
       </div>
 
       {a.hasReorder ? null : (
-        <section className="flex flex-col gap-3 rounded-2xl border border-accent bg-sage-banner p-5 sm:flex-row sm:items-center">
+        <section className="flex flex-col gap-3 rounded-2xl border border-border-strong bg-card p-5 sm:flex-row sm:items-center">
           <h2 className="font-bold">لا يتوفر معيار لإعادة الطلب</h2>
           <p className="min-w-0 flex-1 text-sm leading-7">
             تُعرض الأرصدة دون تصنيف «مخزون منخفض» أو موعد نفاد؛ راجع قيود جودة البيانات.

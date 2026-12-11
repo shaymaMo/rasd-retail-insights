@@ -36,9 +36,8 @@ export function Card({ className, children }: { className?: string; children: Re
   return <section className={cn("rounded-2xl border border-border bg-card p-5", className)}>{children}</section>;
 }
 
-/** Card with the thick edge line used across RASD: sage for information, amber for attention. */
+/** Status card; the tone is kept for callers, both tones share the same light border in the current design. */
 export function EdgeCard({
-  tone = "sage",
   className,
   children,
 }: {
@@ -49,8 +48,7 @@ export function EdgeCard({
   return (
     <section
       className={cn(
-        "rounded-2xl border border-e-[3px] bg-card p-5",
-        tone === "sage" ? "border-accent" : "border-warning",
+        "rounded-2xl border border-border bg-card p-5",
         className,
       )}
     >
@@ -83,7 +81,11 @@ export function StepBar({ current, reached }: { current: number; reached: number
         );
         const cls = cn(
           "flex min-h-10 items-center gap-2 rounded-lg px-3 text-sm",
-          n === current ? "bg-primary font-bold text-primary-foreground" : "bg-secondary text-muted-foreground",
+          n === current
+            ? "bg-primary font-bold text-primary-foreground"
+            : n <= reached
+              ? "border border-border bg-card text-foreground"
+              : "bg-secondary text-muted-foreground",
         );
         return (
           <li key={s.to} className="min-w-0">

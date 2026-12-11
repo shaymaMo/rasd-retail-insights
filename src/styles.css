@@ -171,13 +171,18 @@
   --color-warning: var(--warning);
   --color-warning-soft: var(--warning-soft);
   --color-warning-foreground: var(--warning-foreground);
+  --color-border-strong: var(--border-strong);
+  --color-priority-high: var(--priority-high);
+  --color-priority-high-soft: var(--priority-high-soft);
+  --color-priority-low: var(--priority-low);
+  --color-priority-low-soft: var(--priority-low-soft);
   --font-sans: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
   --font-logo: "Thmanyah Sans", "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
 }
 
 :root {
   --radius: 0.875rem;
-  --background: oklch(0.957 0.011 95.2);
+  --background: oklch(0.985 0.003 106.4);
   --foreground: oklch(0.338 0.046 184.3);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.338 0.046 184.3);
@@ -185,9 +190,9 @@
   --popover-foreground: oklch(0.338 0.046 184.3);
   --primary: oklch(0.338 0.046 184.3);
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.957 0.011 95.2);
+  --secondary: oklch(0.985 0.003 106.4);
   --secondary-foreground: oklch(0.338 0.046 184.3);
-  --muted: oklch(0.912 0.009 128.6);
+  --muted: oklch(0.957 0.011 95.2);
   --muted-foreground: oklch(0.52 0.025 185);
   --accent: oklch(0.696 0.057 173.6);
   --accent-foreground: oklch(0.27 0.045 184.3);
@@ -196,22 +201,27 @@
   --border: oklch(0.9 0.008 150);
   --input: oklch(0.9 0.008 150);
   --ring: oklch(0.696 0.057 173.6);
-  /* RASD identity: sage tints for calm states, amber for anything that needs attention. */
+  /* RASD identity: sage tints for calm states, soft amber for attention, tinted pills for priority. */
   --sage-soft: oklch(0.946 0.009 179.6);
   --sage-banner: oklch(0.911 0.014 138.7);
   --sage-mid: oklch(0.816 0.033 166);
-  --warning: oklch(0.813 0.098 75.2);
-  --warning-soft: oklch(0.965 0.016 86.4);
-  --warning-foreground: oklch(0.3 0.045 184.3);
+  --warning: oklch(0.906 0.033 85.5);
+  --warning-soft: oklch(0.955 0.014 74.4);
+  --warning-foreground: oklch(0.549 0.124 60.8);
+  --border-strong: oklch(0.652 0.011 164.7);
+  --priority-high: oklch(0.522 0.153 17.4);
+  --priority-high-soft: oklch(0.953 0.013 11.5);
+  --priority-low: oklch(0.493 0.015 164.3);
+  --priority-low-soft: oklch(0.958 0.004 271.4);
   --chart-1: oklch(0.338 0.046 184.3);
   --chart-2: oklch(0.696 0.057 173.6);
   --chart-3: oklch(0.816 0.033 166);
-  --chart-4: oklch(0.813 0.098 75.2);
+  --chart-4: oklch(0.549 0.124 60.8);
   --chart-5: oklch(0.52 0.025 185);
   --sidebar: oklch(0.338 0.046 184.3);
   --sidebar-foreground: oklch(0.97 0.008 170);
-  --sidebar-primary: oklch(0.696 0.057 173.6);
-  --sidebar-primary-foreground: oklch(0.25 0.045 184.3);
+  --sidebar-primary: oklch(1 0 0);
+  --sidebar-primary-foreground: oklch(0.338 0.046 184.3);
   --sidebar-accent: oklch(0.4 0.046 184.3);
   --sidebar-accent-foreground: oklch(1 0 0);
   --sidebar-border: oklch(0.4 0.046 184.3);

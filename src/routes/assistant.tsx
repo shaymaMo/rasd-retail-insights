@@ -153,7 +153,7 @@ function Chat({ approved }: { approved: Approved }) {
               type="button"
               disabled={busy}
               onClick={() => void send(s)}
-              className={`min-h-11 rounded-xl border border-border bg-card px-4 py-2 text-start text-sm text-muted-foreground transition-colors hover:bg-sage-soft hover:text-foreground disabled:cursor-not-allowed disabled:opacity-60 ${i === SUGGESTIONS.length - 1 ? "sm:col-span-2" : ""}`}
+              className={`min-h-11 rounded-xl bg-muted px-4 py-2 text-start text-sm text-muted-foreground transition-colors hover:bg-sage-soft hover:text-foreground disabled:cursor-not-allowed disabled:opacity-60 ${i === SUGGESTIONS.length - 1 ? "sm:col-span-2" : ""}`}
             >
               {s}
             </button>

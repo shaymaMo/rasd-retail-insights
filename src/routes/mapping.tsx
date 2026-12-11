@@ -123,7 +123,7 @@ function MapTable({
                 <span role="cell" className="text-sm text-muted-foreground">
                   {sample(example)}
                 </span>
-                <label role="cell" className="relative block rounded-lg border border-accent px-3 py-2.5 focus-within:outline-2 focus-within:outline-ring">
+                <label role="cell" className="relative block rounded-lg border border-border-strong px-3 py-2.5 focus-within:outline-2 focus-within:outline-ring">
                   <span className="block text-sm font-bold">{field ? fieldLabel(kind, field) : "غير مستخدم"} · تعديل</span>
                   <span dir="ltr" className="block text-end text-sm text-muted-foreground">
                     {field ?? "—"}

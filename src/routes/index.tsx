@@ -132,7 +132,7 @@ function UploadPage() {
             onClick={() => store.setMode(mode)}
             className={cn(
               "min-h-12 rounded-xl border px-4 text-[15px] font-bold transition-colors",
-              store.mode === mode ? "border-accent bg-accent text-accent-foreground" : "border-border bg-card hover:bg-sage-soft",
+              store.mode === mode ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:bg-sage-soft",
             )}
           >
             {label}
@@ -149,7 +149,7 @@ function UploadPage() {
         onDragLeave={() => setOver(false)}
         onDrop={onDrop}
         className={cn(
-          "grid gap-4 rounded-2xl border border-dashed border-accent bg-card p-5 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-start",
+          "grid gap-4 rounded-2xl border border-dashed border-border-strong bg-card p-5 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-start",
           over && "bg-sage-soft",
         )}
       >
